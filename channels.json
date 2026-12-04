@@ -1,34 +1,4 @@
 {
-    "atombein1": [
-        "https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-1.m3u8"
-    ],
-    "atombein2": [
-        "https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-2.m3u8"
-    ],
-    "atombein3": [
-        "https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-3.m3u8"
-    ],
-    "atombein4": [
-        "https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-4.m3u8"
-    ],
-    "atombein5": [
-        "https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-4.m3u8"
-    ],
-    "atombeinmax1": [
-        "https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-max-1.m3u8"
-    ],
-    "atombeinmax2": [
-        "https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-max-2.m3u8"
-    ],
-    "atomssport": [
-        "https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/s-sport.m3u8"
-    ],
-    "atomssport2": [
-        "https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/s-sport-2.m3u8"
-    ],
-    "atomaspor": [
-        "https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/a-spor.m3u8"
-    ],
     "atv": [
         "https://vavoo1.magnitude.workers.dev/play/atv",
         "https://vavoo2.magnitude2.workers.dev/play/atv",
