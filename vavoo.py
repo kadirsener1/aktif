@@ -103,7 +103,7 @@ def yayin_yakala_ve_kaydet(
 
         browser.close()
 
-    json_dosya_yolu = os.path.join(cikti_klasoru, "channels.json")
+    json_dosya_yolu = "channels.json"
     with open(json_dosya_yolu, "w", encoding="utf-8") as jf:
         json.dump(tum_kanallar, jf, ensure_ascii=False, indent=4)
     print(f"\n[✓] Tüm bulunan kanallar JSON olarak kaydedildi: {json_dosya_yolu}")
