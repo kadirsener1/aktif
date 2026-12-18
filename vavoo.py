@@ -10,6 +10,23 @@ def dosya_adi_temizle(ad):
     return temiz or "yayin"
 
 
+def json_yukle(dosya_yolu="channels.json"):
+    if os.path.exists(dosya_yolu):
+        try:
+            with open(dosya_yolu, "r", encoding="utf-8") as jf:
+                veri = json.load(jf)
+                if isinstance(veri, dict):
+                    return veri
+        except (json.JSONDecodeError, OSError):
+            pass
+    return {}
+
+
+def json_kaydet(veri, dosya_yolu="channels.json"):
+    with open(dosya_yolu, "w", encoding="utf-8") as jf:
+        json.dump(veri, jf, ensure_ascii=False, indent=4)
+
+
 def yayin_yakala_ve_kaydet(
     hedefler,
     cikti_klasoru="vavoo",
@@ -19,7 +36,12 @@ def yayin_yakala_ve_kaydet(
 ):
     os.makedirs(cikti_klasoru, exist_ok=True)
     engellenecek_kaynaklar = {"image", "media", "font", "stylesheet"}
-    tum_kanallar = {}
+    json_dosya_yolu = "channels.json"
+
+    # Varsa eski channels.json verilerini yükle, yoksa boş sözlük başlat
+    tum_kanallar = json_yukle(json_dosya_yolu)
+    if tum_kanallar:
+        print(f"[*] Mevcut {json_dosya_yolu} yüklendi ({len(tum_kanallar)} kayıtlı kanal bulundu).")
 
     with sync_playwright() as p:
         browser = p.chromium.launch(
@@ -84,7 +106,14 @@ def yayin_yakala_ve_kaydet(
 
             if bulunan_yayinlar:
                 temiz_ad = dosya_adi_temizle(yayin_adi)
+                islem_durumu = "güncellendi" if temiz_ad in tum_kanallar else "eklendi"
+
+                # Aynı kanal varsa eski linklerin üzerine yazar, çift kayıt oluşturmaz
                 tum_kanallar[temiz_ad] = bulunan_yayinlar
+
+                # Kanal bulunur bulunmaz channels.json anlık güncellenir
+                json_kaydet(tum_kanallar, json_dosya_yolu)
+                print(f"[✓] '{temiz_ad}' {json_dosya_yolu} dosyasında {islem_durumu}.")
 
                 for akis_no, link in enumerate(bulunan_yayinlar, 1):
                     # Birden fazla akış yakalanırsa çakışmaması için numaralandırılır
@@ -99,14 +128,11 @@ def yayin_yakala_ve_kaydet(
 
                     print(f"[✓] Kaydedildi ({time.time() - baslangic:.1f}s): {dosya_yolu}")
             else:
-                print(f"[-] '{yayin_adi}' için akış bağlantısı bulunamadı, dosya oluşturulmadı.")
+                print(f"[-] '{yayin_adi}' için akış bağlantısı bulunamadı, mevcut JSON kaydına dokunulmadı.")
 
         browser.close()
 
-    json_dosya_yolu = "channels.json"
-    with open(json_dosya_yolu, "w", encoding="utf-8") as jf:
-        json.dump(tum_kanallar, jf, ensure_ascii=False, indent=4)
-    print(f"\n[✓] Tüm bulunan kanallar JSON olarak kaydedildi: {json_dosya_yolu}")
+    print(f"\n[✓] Tarama tamamlandı. Toplam {len(tum_kanallar)} kanal {json_dosya_yolu} içinde kayıtlı.")
 
 
 if __name__ == "__main__":
