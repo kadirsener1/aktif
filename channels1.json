@@ -1,50 +1,6 @@
 {
-    "atv": [
-        "https://vavoo.to/vavoo-iptv/play/125559433707e42d1e715f"
-    ],
-    "atv2": [
-        "https://vavoo.to/vavoo-iptv/play/28610106416f22e0cc8dbc"
-    ],
-    "now": [
-        "https://vavoo.to/vavoo-iptv/play/2769713183b7a2cf8dde9b"
-    ],
-    "now2": [
-        "https://vavoo.to/vavoo-iptv/play/1498459094c86300dd688c"
-    ],
-    "gurme": [
-        "https://vavoo.to/vavoo-iptv/play/35832308581a7336e4ddeb"
-    ],
-    "beiniz": [
-        "https://vavoo.to/vavoo-iptv/play/31561783590bdea7d4bf69"
-    ],
-    "natgeo": [
-        "https://vavoo.to/vavoo-iptv/play/1514492628e6d09b31660c"
-    ],
-    "natgeowild": [
-        "https://vavoo.to/vavoo-iptv/play/1324166169d75d5197aa7" 
-    ],
-     "discovery": [
-        "https://vavoo.to/vavoo-iptv/play/4017734592f45fd8456678"
-    ],
-    "id": [
-        "https://vavoo.to/vavoo-iptv/play/9700986623c97a7651f69"
-    ],
-    "lovenature": [
-        "https://vavoo.to/vavoo-iptv/play/3309481234d6bfa8dd5880"
-    ],
-    "bbcearth": [
-        "https://vavoo.to/vavoo-iptv/play/3542661904b4290d308828"
-    ],
-    "viasathistory": [
-        "https://vavoo.to/vavoo-iptv/play/1165670263945583e36e19"
-    ],
-    "specialboxbelgesel": [
-        "https://vavoo.to/vavoo-iptv/play/17854799144cbb1c340ac1"
-    ],
-    "tarihtv": [
-        "https://vavoo.to/vavoo-iptv/play/3856957052050da882aa10"
-    ],
-     "beinsport1sd": [
+    "--- SPOR ---": [],
+    "beinsport1sd": [
         "https://vavoo.to/vavoo-iptv/play/143239535a2e3c23c1d16"
     ],
     "bein1feed720p": [
@@ -128,12 +84,20 @@
     "eurosport2": [
         "https://vavoo.to/vavoo-iptv/play/223746421983f4d7bb23cf"
     ],
-    "yabantv": [
-        "https://vavoo.to/vavoo-iptv/play/42046159902bf40614cf6e"
+    "--- ULUSAL ---": [],
+    "atv": [
+        "https://vavoo.to/vavoo-iptv/play/125559433707e42d1e715f"
     ],
-    "koytv": [
-        "https://vavoo.to/vavoo-iptv/play/685300988b10d8590b08d"
+    "atv2": [
+        "https://vavoo.to/vavoo-iptv/play/28610106416f22e0cc8dbc"
     ],
+    "now": [
+        "https://vavoo.to/vavoo-iptv/play/2769713183b7a2cf8dde9b"
+    ],
+    "now2": [
+        "https://vavoo.to/vavoo-iptv/play/1498459094c86300dd688c"
+    ],
+    "--- HABER ---": [],
     "cnn": [
         "https://vavoo.to/vavoo-iptv/play/2056768647bd7eb3f3cf70"
     ],
@@ -143,13 +107,54 @@
     "akit": [
         "https://vavoo.to/vavoo-iptv/play/1862240206bdae999f9066"
     ],
-"anigo": [
+    "--- BELGESEL ---": [],
+    "gurme": [
+        "https://vavoo.to/vavoo-iptv/play/35832308581a7336e4ddeb"
+    ],
+    "beiniz": [
+        "https://vavoo.to/vavoo-iptv/play/31561783590bdea7d4bf69"
+    ],
+    "natgeo": [
+        "https://vavoo.to/vavoo-iptv/play/1514492628e6d09b31660c"
+    ],
+    "natgeowild": [
+        "https://vavoo.to/vavoo-iptv/play/1324166169d75d5197aa7" 
+    ],
+     "discovery": [
+        "https://vavoo.to/vavoo-iptv/play/4017734592f45fd8456678"
+    ],
+    "id": [
+        "https://vavoo.to/vavoo-iptv/play/9700986623c97a7651f69"
+    ],
+    "lovenature": [
+        "https://vavoo.to/vavoo-iptv/play/3309481234d6bfa8dd5880"
+    ],
+    "bbcearth": [
+        "https://vavoo.to/vavoo-iptv/play/3542661904b4290d308828"
+    ],
+    "viasathistory": [
+        "https://vavoo.to/vavoo-iptv/play/1165670263945583e36e19"
+    ],
+    "specialboxbelgesel": [
+        "https://vavoo.to/vavoo-iptv/play/17854799144cbb1c340ac1"
+    ],
+    "tarihtv": [
+        "https://vavoo.to/vavoo-iptv/play/3856957052050da882aa10"
+    ],
+    "yabantv": [
+        "https://vavoo.to/vavoo-iptv/play/42046159902bf40614cf6e"
+    ],
+    "koytv": [
+        "https://vavoo.to/vavoo-iptv/play/685300988b10d8590b08d"
+    ],
+    "--- ÇOCUK ---": [],
+    "anigo": [
         "https://vavoo.to/vavoo-iptv/play/2046583925cdbd476d8733"
     ],
     "smartcocuk": [
         "https://vavoo.to/vavoo-iptv/play/4277750275dc95e89a7a22"
     ],
-"davinci": [
+    "davinci": [
         "https://vavoo.to/vavoo-iptv/play/41034540643b582da308f"
     ],
     "redboxani1": [
