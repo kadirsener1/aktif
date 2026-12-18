@@ -35,11 +35,11 @@ jobs:
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
 
-          # vavoo klasörü altındaki tüm değişiklikleri sahneye al
-          git add vavoo/
+          # Hem vavoo klasörünü hem ana dizindeki channels.json dosyasını ekle
+          git add vavoo/ channels.json
           if git diff --staged --quiet; then
-            echo "vavoo/ klasorunde herhangi bir degisiklik yok."
+            echo "Herhangi bir degisiklik yok."
           else
-            git commit -m "Otomatik Guncelleme: vavoo M3U8 dosyalari [skip ci]"
+            git commit -m "Otomatik Guncelleme: vavoo M3U8 ve channels.json [skip ci]"
             git push
           fi
